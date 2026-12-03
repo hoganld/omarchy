@@ -15,7 +15,8 @@ systemctl enable \
   NetworkManager.service \
   power-profiles-daemon.service \
   systemd-oomd.service \
-  omarchy-shutdown-ramfs.timer
+  omarchy-shutdown-ramfs.timer \
+  keyd.service
 
 # Don't let network-online.target hold up graphical.target waiting for
 # DHCP/Wi-Fi association. Nothing in the session needs to block on the network.

@@ -77,6 +77,7 @@ inxi
 networkmanager
 jq
 kernel-modules-hook
+keyd
 kmscon
 lazygit
 less
