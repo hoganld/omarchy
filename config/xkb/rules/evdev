@@ -1,0 +1,13 @@
+! layout = keycodes
+  usa = evdev+aliases(qwerty)
+
+! layout = types
+  usa = complete
+
+! layout = compat
+  usa = complete
+
+! layout = symbols
+  usa = kog(base)
+
+! include %S/evdev
