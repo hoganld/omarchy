@@ -4,14 +4,10 @@ xxxx:yyyy
 include common.conf
 
 [main]
-# Important key mappings
-# f13     => Meta
-# f14     => Hyper
-# f24     => Command
 capslock = layer(control)
 leftalt = layer(meta)
-leftmeta = f13
-rightalt = f14
+leftmeta = hiragana
+rightalt = hanja
 rightmeta = layer(alt)
-leftcontrol = f24
+leftcontrol = open
 # ?? = katakanahiragana

@@ -3,13 +3,5 @@ xxxx:yyyy
 
 include common.conf
 
-# [main]
-# Set import key mappings in QMK:
-# f13     => Meta
-# f14     => Hyper
-# f24     => Command
-
 # [shift]
 # esc = ~
-# katakanahiragana = capslock
-# shift = capslock
