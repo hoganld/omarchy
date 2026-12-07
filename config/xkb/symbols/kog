@@ -96,6 +96,20 @@ xkb_symbols "pc105" {
     key <KIUP> {[  XF86KbdBrightnessUp  ]};
 };
 
+partial alphanumeric_keys
+xkb_symbols "grave_escape" {
+    // This option is intended to be used on a programmable keyboard,
+    // where Esc and Grave share a physical key, and Grave can be
+    // assigned to a <Function> layer. Thus:
+    // 
+    // <ESC>                =>  Escape
+    // <Shift> + <ESC>,     =>  asciitilde (~)
+    // <Function> + <ESC>,  =>  grave (`)
+    //
+    // This eliminates the need to hold <Shift> + <Function> in order to type asciitilde
+    key  <ESC> {[  Escape, asciitilde  ]};
+};
+
 default partial alphanumeric_keys modifier_keys
 xkb_symbols "base" {
   include "kog(pc105)"
