@@ -8,6 +8,8 @@
   usa = complete
 
 ! layout = symbols
-  usa = kog(base)
+  usa    = spacecadet(base)
+  launch = spacecadet(launch)
+  cadet  = spacecadet(cadet)
 
 ! include %S/evdev

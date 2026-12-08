@@ -1,0 +1,20 @@
+Custom Modifiers
+================
+
+XKB allows custom modifiers. I have taken advantage of this to give myself extra modifiers. Notably, Meta and Hyper. And a completely fictional but also perfectly functional modifier called "Command".
+
+I implemented these important keys by repurposing existing keys that do not appear on any keyboard I will ever use. There are two ways to get these keys:
+
+1. Use a keyboard that uses programmable firmware, such as QMK, and directly change the keycode sent by the keys.
+
+2. Use keyd to translate the keycodes sent by the keyboard to the keycodes XKB expects.
+
+Since you are reading a README in a directory full of keyd config files and templates, you are probably dealing with the second case. Here are the mappings you need, from keyd names to XKB keysyms.
+
+hiragana         => Meta_L
+katakana         => Meta_R
+hangeul          => Hyper_L
+hanja            => Hyper_R
+open             => Execute (The "Command" key)
+zenkakuhankaku   => Not a modifier, rather used as a leader key for Emacs
+katakanahiragana => Not a modifier, rather used for toggling the input language
