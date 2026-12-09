@@ -2,6 +2,3 @@
 xxxx:yyyy
 
 include common.conf
-
-# [shift]
-# esc = ~

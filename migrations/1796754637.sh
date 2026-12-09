@@ -1,5 +1,5 @@
-echo "Updating keyboard configuration"
-
+echo "Updating keyboard configuration..."
+echo "Installing config files..."
 export OMARCHY_PATH="$HOME/.local/share/omarchy"
 export CONFIG_PATH="$HOME/.config"
 export KEYD_PATH="/etc/keyd"
@@ -16,7 +16,10 @@ sudo cp $OMARCHY_PATH/default/keyd/code.conf     $KEYD_PATH/code.conf
 sudo cp $OMARCHY_PATH/default/keyd/macbook.conf  $KEYD_PATH/macbook.conf
 sudo cp $OMARCHY_PATH/default/keyd/launch.conf   $KEYD_PATH/launch.conf
 
-echo "Keyboard configuration updated"
-
 echo "Reloading Hyprland..."
 hyprctl reload
+
+echo "Restarting keyd..."
+sudo systemctl restart keyd
+
+echo "Keyboard configuration updated."
