@@ -1,59 +1,7 @@
-partial alphanumeric_keys modifier_keys
-xkb_symbols "us_greek" {
-
-    key <TLDE>  {[ grave,        asciitilde                 ]};
-    key <AE01>  {[ 1,            exclam                     ]};
-    key <AE02>  {[ 2,            at                         ]};
-    key <AE03>  {[ 3,            numbersign                 ]};
-    key <AE04>  {[ 4,            dollar                     ]};
-    key <AE05>  {[ 5,            percent                    ]};
-    key <AE06>  {[ 6,            asciicircum                ]};
-    key <AE07>  {[ 7,            ampersand                  ]};
-    key <AE08>  {[ 8,            asterisk                   ]};
-    key <AE09>  {[ 9,            parenleft                  ]};
-    key <AE10>  {[ 0,            parenright                 ]};
-    key <AE11>  {[ minus,        underscore                 ]};
-    key <AE12>  {[ equal,        plus                       ]};
-
-    key <AD01>  {[ q,            Q                          ]};
-    key <AD02>  {[ w,            W                          ]};
-    key <AD03>  {[ e,            E,          U03B5,   U0395 ]}; // epsilon
-    key <AD04>  {[ r,            R,          U03C1,   U03A1 ]}; // rho
-    key <AD05>  {[ t,            T,          U03C4,   U03A4 ]}; // tau
-    key <AD06>  {[ y,            Y,          U03C5,   U03A5 ]}; // upsilon
-    key <AD07>  {[ u,            U,          U03B8,   U0398 ]}; // theta
-    key <AD08>  {[ i,            I,          U03B9,   U0399 ]}; // iota
-    key <AD09>  {[ o,            O,          U03BF,   U039F ]}; // omicron
-    key <AD10>  {[ p,            P,          U03C0,   U03A0 ]}; // pi
-    key <AD11>  {[ bracketleft,  braceleft                  ]};
-    key <AD12>  {[ bracketright, braceright                 ]};
-
-    key <AC01>  {[ a,            A,          U03B1,   U0391 ]}; // alpha
-    key <AC02>  {[ s,            S,          U03C3,   U03A3 ]}; // sigma
-    key <AC03>  {[ d,            D,          U03B4,   U0394 ]}; // delta
-    key <AC04>  {[ f,            F,          U03C6,   U03A6 ]}; // phi
-    key <AC05>  {[ g,            G,          U03B3,   U0393 ]}; // gamma
-    key <AC06>  {[ h,            H,          U03B7,   U0397 ]}; // eta
-    key <AC07>  {[ j,            J,          U03BE,   U039E ]}; // xi
-    key <AC08>  {[ k,            K,          U03BA,   U039A ]}; // kappa
-    key <AC09>  {[ l,            L,          U03BB,   U039B ]}; // lamda
-    key <AC10>  {[ semicolon,    colon                      ]};
-    key <AC11>  {[ apostrophe,   quotedbl                   ]};
-    key <BKSL>  {[ backslash,    bar                        ]};
-
-    key <AB01>  {[ z,            Z,          U03B6,   U0396 ]}; // zeta
-    key <AB02>  {[ x,            X,          U03C7,   U03A7 ]}; // chi
-    key <AB03>  {[ c,            C,          U03C8,   U03A8 ]}; // psi
-    key <AB04>  {[ v,            V,          U03C9,   U03A9 ]}; // omega
-    key <AB05>  {[ b,            B,          U03B2,   U0392 ]}; // beta
-    key <AB06>  {[ n,            N,          U03BD,   U039D ]}; // nu
-    key <AB07>  {[ m,            M,          U03BC,   U039C ]}; // mu
-    key <AB08>  {[ comma,        less                       ]};
-    key <AB09>  {[ period,       greater                    ]};
-    key <AB10>  {[ slash,        question                   ]};
-};
-
-
+// This "pc105" section replaces the  system `symbols/pc` file,
+// which defines the keys that are common to all standard layouts.
+// We modify those symbols to maximize the modifiers available to
+// Emacs and Hyprland.
 partial alphanumeric_keys modifier_keys
 xkb_symbols "pc105" {
 
@@ -67,31 +15,17 @@ xkb_symbols "pc105" {
 
     key <SPCE> {[  space  ]};
 
+    key <MENU> {[  Multi_key  ]}; // The Compose key
+    key <OPEN> {[  Execute    ]}; // The Command key
+
     key <LFSH> {[  Shift_L    ]};
     key <RTSH> {[  Shift_R    ]};
     key <LCTL> {[  Control_L  ]};
     key <RCTL> {[  Control_R  ]};
-    key <LALT> {[  Alt_L      ]};
+    key <LALT> {[  Meta_L     ]};
     key <RALT> {[  Alt_R      ]};
     key <LWIN> {[  Super_L    ]};
-    key <RWIN> {[  Super_R    ]};
-
-    // Use NumLock to access Level3
-    key <NMLK> {
-        [ ISO_Level3_Latch, ISO_Level3_Lock ],
-        type[Group1] = "TWO_LEVEL"
-    };
-
-    key <MENU> {[  Multi_key ]}; // The Compose key
-    key <OPEN> {[  Execute   ]}; // The Command key
-
-    // Repurposed Japanese & Korean keys
-    key <HIRA> {[  Meta_L            ]};
-    key <KATA> {[  Meta_R            ]};
-    key <HNGL> {[  Hyper_L           ]};
-    key <HJCV> {[  Hyper_R           ]};
-    key <HKTG> {[  Hiragana_Katakana ]}; // Toggles input language
-    key <ZEHA> {[  Zenkaku_Hankaku   ]}; // The Zen key
+    key <RWIN> {[  Hyper_R    ]};
 
     // To the standard modifiers we add Meta, Hyper and Command
     modifier_map Shift   { Shift_L,   Shift_R   };
@@ -103,9 +37,8 @@ xkb_symbols "pc105" {
     modifier_map Mod4    { Super_L,   Super_R   };
     modifier_map Mod5    { Execute              };
 
-
     // Five fake keys for virtual<->real modifiers mapping:
-    key  <ALT> {[  NoSymbol, Alt_L  ]};
+    key  <ALT> {[  NoSymbol, Alt_R  ]};
     modifier_map Mod1  { <ALT> };
 
     key <META> {[  NoSymbol, Meta_L  ]};
@@ -138,10 +71,20 @@ xkb_symbols "pc105" {
     key <LEFT> {[  Left    ]};
     key <RGHT> {[  Right   ]};
 
+    key <NMLK> {[  Num_Lock  ]};
+    include "keypad(x11)"
+
     // Extra Japanese keys:
     key <MUHE> {[  Muhenkan           ]};
     key <HENK> {[  Henkan             ]};
-    key <AE13> {[  yen, bar           ]};
+    key <ZEHA> {[  Zenkaku_Hankaku    ]};
+    key <HKTG> {[  Hiragana_Katakana  ]}; // Toggles input language
+    key <HIRA> {[  Hiragana           ]};
+    key <KATA> {[  Katakana           ]};
+
+    // Extra Korean keys:
+    key <HNGL> {[  Hangul             ]};
+    key <HJCV> {[  Hangul_Hanja       ]};
 
     // The extra "ISO" key on many European keyboards:
     key <LSGT> {[  less,  greater,    bar,  brokenbar  ]};
@@ -153,41 +96,9 @@ xkb_symbols "pc105" {
 };
 
 
-partial alphanumeric_keys
-xkb_symbols "grave_escape" {
-    // This option is intended to be used on a programmable keyboard,
-    // where Esc and Grave share a physical key, and Grave can be
-    // assigned to a <Function> layer. Thus:
-    // 
-    // <ESC>                =>  Escape
-    // <Shift> + <ESC>,     =>  asciitilde (~)
-    // <Function> + <ESC>,  =>  grave (`)
-    //
-    // This eliminates the need to hold <Shift> + <Function> in order to type asciitilde
-    key  <ESC> {[  Escape, asciitilde  ]};
-};
-
-
 default partial alphanumeric_keys modifier_keys
 xkb_symbols "base" {
   include "spacecadet(pc105)"
   include "us"
   include "inet(evdev)"
-};
-
-
-partial alphanumeric_keys modifier_keys
-xkb_symbols "launch" {
-  include "spacecadet(pc105)"
-  include "spacecadet(us_greek)"
-  include "inet(evdev)"
-};
-
-
-partial alphanumeric_keys modifier_keys
-xkb_symbols "cadet" {
-  include "spacecadet(pc105)"
-  include "spacecadet(us_greek)"
-  include "inet(evdev)"
-  include "spacecadet(grave_escape)"
 };

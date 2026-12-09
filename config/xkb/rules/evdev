@@ -1,15 +1,13 @@
 ! layout = keycodes
-  usa = evdev+aliases(qwerty)
+  spacecadet = evdev+aliases(qwerty)
 
 ! layout = types
-  usa = complete
+  spacecadet = complete
 
 ! layout = compat
-  usa = complete
+  spacecadet = complete
 
 ! layout = symbols
-  usa    = spacecadet(base)
-  launch = spacecadet(launch)
-  cadet  = spacecadet(cadet)
+  spacecadet = spacecadet(base)
 
 ! include %S/evdev

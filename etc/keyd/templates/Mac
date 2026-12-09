@@ -1,13 +1,14 @@
 [ids]
 xxxx:yyyy
 
-include common.conf
-
 [main]
 capslock = layer(control)
 leftalt = layer(meta)
-leftmeta = hiragana
-rightalt = hanja
-rightmeta = layer(alt)
+leftmeta = layer(alt)
+rightalt = rightmeta
+rightmeta = layer(altgr)
 leftcontrol = open
 # ?? = katakanahiragana
+
+[shift]
+shift = capslock
