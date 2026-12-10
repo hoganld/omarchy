@@ -6,7 +6,7 @@
 hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt.
-    kb_layout = "usa",
+    kb_layout = "spacecadet",
     -- kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
 
     -- Use a specific keyboard variant if needed (e.g. intl for international keyboards).
