@@ -14,15 +14,15 @@
 --   omarchy_preinstalled_bindings = false
 
 -- Add a new binding. xdg-terminal-exec opens the default terminal.
--- o.bind("SUPER + SHIFT + R", "SSH", "xdg-terminal-exec -e ssh your-server")
+-- o.bind("CMD + SHIFT + R", "SSH", "xdg-terminal-exec -e ssh your-server")
 
 -- Change an existing binding. o.rebind takes the same arguments as o.bind.
 -- This example replaces the default file manager with Flea.
--- o.rebind("SUPER + SHIFT + F", "File manager", { launch = "flea" })
+-- o.rebind("CMD + SHIFT + F", "File manager", { launch = "flea" })
 
 -- Disable a default binding without replacing it.
--- hl.unbind("SUPER + SHIFT + B")
+-- hl.unbind("CMD + SHIFT + B")
 
 -- Logitech MX Keys examples:
--- o.bind("SUPER + H", nil, "voxtype record toggle")
--- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
+-- o.bind("CMD + H", nil, "voxtype record toggle")
+-- o.bind("CMD + PERIOD", nil, { panel = "omarchy.emojis" })
