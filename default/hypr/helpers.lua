@@ -192,6 +192,47 @@ function o.bind(keys, description, dispatcher, options)
   hl.bind(keys, dispatcher, opts)
 end
 
+-- A function to simplify the implementation of o.bind_to_cmd (and friends) below
+function o.bind_with_prefix(prefix, keys, description, dispatcher, options)
+  local prefixed_keys = prefix .. " + " .. keys
+  o.bind(prefixed_keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Command (Mod5)
+function o.bind_to_cmd(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod5", keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Hyper (Mod3)
+function o.bind_to_hyper(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod3", keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Meta (Mod2)
+function o.bind_to_meta(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod2", keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Command (Mod5)
+function o.bind_to_cmd_meta(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod5 + Mod2", keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Command (Mod5)
+function o.bind_to_cmd_hyper(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod5 + Mod3", keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Command (Mod5)
+function o.bind_to_meta_hyper(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod2 + Mod3", keys, description, dispatcher, options)
+end
+
+-- A convenience function to bind keys to Command (Mod5)
+function o.bind_to_cmd_meta_hyper(keys, description, dispatcher, options)
+  o.bind_with_prefix("Mod5 + Mod2 + Mod3", keys, description, dispatcher, options)
+end
+
 function o.rebind(keys, description, dispatcher, options)
   hl.unbind(keys)
   o.bind(keys, description, dispatcher, options)
