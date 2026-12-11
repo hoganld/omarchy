@@ -15,7 +15,7 @@
 -- that tag, so a window carried out to a tiled workspace loses them.
 --
 -- Titlebars are not tied to the mode: every floating window gets one, on any
--- workspace, so a dialog or a window floated with Super + T can be dragged by
+-- workspace, so a dialog or a window floated with Cmd + T can be dragged by
 -- it too.
 
 require("default.hypr.helpers")
@@ -176,7 +176,7 @@ local function place(window, spot)
 end
 
 -- A window already floating on its own account -- an app with a float rule of
--- its own, a dialog, one popped out with SUPER + T -- is left unclaimed, so it
+-- its own, a dialog, one popped out with CMD + T -- is left unclaimed, so it
 -- is still floating when the mode ends. A fullscreen window is left as it is.
 --
 -- Every tiled window is claimed before any of them is floated: floating one
@@ -552,7 +552,7 @@ local function titlebars()
   -- it, which shows as a box wherever the window isn't fully opaque.
   for _, button in ipairs({
     { icon = "×", shape = "close", action = "hyprctl dispatch 'hl.dsp.window.close({ " .. window .. " })'" },
-    -- Tiling takes the titlebar away, so Super + T is the way back.
+    -- Tiling takes the titlebar away, so Cmd + T is the way back.
     { icon = "◫", shape = "tile", action = "omarchy-hyprland-window-tile %WINDOW%" },
     { icon = "□", shape = "maximize", action = "hyprctl dispatch 'hl.dsp.window.fullscreen({ mode = \"maximized\", action = \"toggle\", " .. window .. " })'" },
     -- Minimized windows wait in the dock, which brings them back.
@@ -595,7 +595,7 @@ end
 
 -- What floating workspaces need on top of the rest of the config: shadows and
 -- opaque windows. Run while the config loads when something floats already,
--- and otherwise the moment a workspace starts floating, so Super + L brings
+-- and otherwise the moment a workspace starts floating, so Cmd + L brings
 -- them without reloading Hyprland.
 set_up_floating = function()
   if floating_ready then

@@ -23,5 +23,5 @@ hl.layer_rule({ match = { namespace = "omarchy-shutdown" }, no_anim = true, anim
 hl.layer_rule({ match = { namespace = "omarchy-restart-cover" }, no_anim = true, animation = "none" })
 
 -- Dev gallery is the main shell workbench; open it maximized like
--- SUPER+ALT+F so component previews have the whole workspace.
+-- CMD+ALT+F so component previews have the whole workspace.
 o.window({ class = "^org.quickshell$", title = "^Omarchy shell – dev gallery$" }, { maximize = true })

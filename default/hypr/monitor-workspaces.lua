@@ -2,7 +2,7 @@
 -- Niri gives every output its own.
 --
 -- Hyprland numbers workspaces globally, so each monitor owns a block of ten:
--- the laptop panel 1-10, the next monitor 11-20, and so on. Super + 3 goes to
+-- the laptop panel 1-10, the next monitor 11-20, and so on. Cmd + 3 goes to
 -- the third workspace in the focused monitor's block, and the bar labels each
 -- monitor's workspaces 1-10.
 --

@@ -265,7 +265,7 @@ end
 
 -- Hyprland starts a fresh Lua state on every reload, so a hold binding would
 -- forget a press made before the reload and skip its release: a chord with the
--- hold key that reloads the config, like Super + Ctrl + Right Alt + Delete for
+-- hold key that reloads the config, like Cmd + Ctrl + Right Alt + Delete for
 -- mirroring, left dictation recording until its time limit. A file in this
 -- Hyprland instance's runtime directory marks the hold, and the reload ends it.
 local function hold_marker(keys)
@@ -286,7 +286,7 @@ end
 -- did, so letting go of the key without the rest of the chord does nothing. It
 -- is also non-consuming: a release bind that ignores modifiers would otherwise
 -- take the key from apps whenever it is pressed with other modifiers, such as
--- Shift+F9, or without them, such as a plain x for SUPER + X.
+-- Shift+F9, or without them, such as a plain x for CMD + X.
 function o.bind_hold(keys, press_description, press, release_description, release, options)
   local held = false
   local marker = hold_marker(keys)

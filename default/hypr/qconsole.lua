@@ -1,6 +1,6 @@
 -- The Quake console: a dimmed overlay that drops down over whatever workspace
 -- you are on. It is its own special workspace, separate from the full-size
--- scratchpad on Super + S. Its bindings live in bindings/tiling.lua, and its
+-- scratchpad on Cmd + S. Its bindings live in bindings/tiling.lua, and its
 -- slide is animated below.
 
 -- How much of the usable screen the console covers, measured from the top.
@@ -172,7 +172,7 @@ end)
 
 -- The panel is only centered while the console holds one tiled window, so the
 -- count has to be rechecked as apps come and go: opened and closed, moved on or
--- off (Super+Shift+Grave, Super+Shift+1), and floated or tiled (Super+T, Super+O).
+-- off (Cmd+Shift+Grave, Cmd+Shift+1), and floated or tiled (Cmd+T, Cmd+O).
 -- window.close is left out, since it still counts the window on its way out and
 -- window.destroy follows it anyway. Measured on Hyprland 0.56.2, a move is
 -- trailed by several window.update_rules, as is a float toggle, and the last of

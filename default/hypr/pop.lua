@@ -1,5 +1,5 @@
 -- Hyprland moves a floating window to another monitor at the same offset from its origin,
--- so a popped-out window (Super+O) would land off-center or off a smaller screen.
+-- so a popped-out window (Cmd+O) would land off-center or off a smaller screen.
 
 local function popped(window)
   for _, tag in ipairs(window.tags or {}) do

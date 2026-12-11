@@ -26,7 +26,7 @@ local kb_variant = vconsole.XKBVARIANT or ""
 local kb_options = "omarchy:shift_caps_compose"
 
 -- Hyprland resolves keybindings against the first entry in kb_layout, not the
--- layout that's currently active, so Omarchy's Latin-keysym bindings (SUPER + W
+-- layout that's currently active, so Omarchy's Latin-keysym bindings (CMD + W
 -- and friends) only fire when a Latin layout leads. Installing with a non-Latin
 -- one would otherwise leave the desktop unusable.
 if is_non_latin(kb_layout:match("^[^,]*"), kb_variant:match("^[^,]*")) then
