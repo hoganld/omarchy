@@ -2,7 +2,7 @@ local keyboard = require("default.hypr.keyboard")
 
 o.bind("CMD + SPACE", "Omarchy menu", { menu = "root" })
 o.bind("CMD + ALT + SPACE", "Apps", { ipc = "omarchy.dock.apps" })
-o.bind("CMD + CTRL + E", "Emojis", { panel = "omarchy.emojis" })
+o.bind("CMD + CTRL + J", "Emojis", { panel = "omarchy.emojis" })
 o.bind("CMD + CTRL + C", "Capture menu", { menu = "capture" })
 o.bind("CMD + CTRL + O", "Toggle menu", { menu = "toggle" })
 o.bind("CMD + CTRL + H", "Hardware menu", { menu = "hardware" })
@@ -11,7 +11,6 @@ o.bind("CMD + ESCAPE", "System menu", { menu = "system" })
 o.bind("XF86PowerOff", "Power menu", { menu = "system" }, { locked = true })
 o.bind("CMD + K", "Keybindings", { menu = "learn.keybindings" })
 o.bind("CMD + ALT + K", "Tmux keybindings", "omarchy-menu-tmux-keybindings")
-o.bind("CMD + CTRL + K", "Herdr keybindings", "omarchy-menu-herdr-keybindings")
 o.bind_toggle("CMD + SHIFT + SPACE", "Toggle top bar", "bar")
 o.bind("CMD + CTRL + SPACE", "Background switcher", { menu = "background" })
 o.bind("CMD + CTRL + W", "Background switcher", { menu = "background" })
@@ -118,7 +117,6 @@ o.bind("CMD + CTRL + ALT + T", "Show time", "omarchy-notification-time")
 o.bind("CMD + CTRL + ALT + B", "Show battery remaining", "omarchy-notification-battery")
 o.bind("CMD + CTRL + ALT + W", "Toggle weather", "omarchy-notification-weather")
 
-o.bind("CMD + SHIFT + CTRL + A", "Agent", "omarchy-agent --pick")
 o.bind("CMD + CTRL + A", "Audio", { panel = "omarchy.audio" })
 o.bind("CMD + CTRL + B", "Bluetooth", { panel = "omarchy.bluetooth" })
 o.bind("CMD + CTRL + D", "Display", { panel = "omarchy.monitor" })
@@ -126,7 +124,6 @@ o.bind("CMD + CTRL + ALT + D", "Calendar", { panel = "omarchy.clock" })
 o.bind("CMD + CTRL + ALT + E", "World clock", { panel = "omarchy.elsewhen" })
 o.bind("CMD + CTRL + N", "Network", { panel = "omarchy.network" })
 o.bind("CMD + CTRL + P", "Power", { panel = "omarchy.power" })
-o.bind("CMD + CTRL + X", "Agents", { panel = "omarchy.agents" })
 o.bind("CMD + SHIFT + T", "Activity", { tui = "btop" })
 
 -- The letters above name a panel; the numbers count them. 1 is the leftmost
@@ -140,6 +137,18 @@ for panel = 1, 9 do
     { panel_at = "right:" .. panel }
   )
 end
+
+-- F-row shortcuts
+o.bind("F13", "Activity", { tui = "btop" })
+o.bind("F14", "Network", { panel = "omarchy.network" })
+o.bind("F15", "Bluetooth", { panel = "omarchy.bluetooth" })
+o.bind("F16", "Audio", { panel = "omarchy.audio" })
+o.bind("F17", "Theme menu", { menu = "theme" })
+o.bind("F18", "Toggle night light", "omarchy-toggle-nightlight")
+
+-- Pause is the lock key
+o.bind("PAUSE", "Toggle idle timer", "omarchy-toggle-idle")
+o.bind("CMD + PAUSE", "Lock screen", "omarchy-system-lock")
 
 o.bind("CMD + CTRL + Z", "Zoom in", function()
   local zoom = hl.get_config("cursor.zoom_factor") or 1
