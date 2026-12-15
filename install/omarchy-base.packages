@@ -28,11 +28,11 @@ docker-buildx
 docker-compose
 dosfstools
 dotnet-runtime
+emacs-lucid
 exfatprogs
 expac
 eza
 fakeroot
-fantasi
 fastfetch
 fcitx5
 fcitx5-chewing
@@ -45,7 +45,6 @@ fcitx5-table-extra
 fd
 ffmpeg
 ffmpegthumbnailer
-flowtunes
 folio
 fontconfig
 foot
@@ -79,7 +78,6 @@ jq
 kernel-modules-hook
 keyd
 kmscon
-lazygit
 less
 libsecret
 libvips
@@ -99,14 +97,9 @@ noto-fonts
 noto-fonts-cjk-vf
 noto-fonts-emoji
 nss-mdns
-nvim
-obsidian
-omacalc
 omacut
 omaview
-omawrite
 omarchy-boot-secure
-omarchy-nvim
 omarchy-hyprland-titlebars
 # Local model recipes and their engine.
 omarchy-local-ai
@@ -153,7 +146,6 @@ signed
 slurp
 socat
 starship
-superwhisper-bin
 sway
 system-config-printer
 terminus-font
@@ -172,7 +164,8 @@ unzip
 usage
 uv
 uwsm
-vi
+vim
+wev
 whois
 wireless-regdb
 wireplumber
