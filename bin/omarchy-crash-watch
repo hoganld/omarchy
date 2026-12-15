@@ -108,8 +108,7 @@ announce_crash() {
     --urgency critical \
     --glyph "$CRASH_GLYPH" \
     "$(omarchy-i18n crash.processCrashed "$comm")" \
-    "$(omarchy-i18n crash.diagnose)" \
-    --exec omarchy-agent-crash "$pid" "$comm" "$exe" "$signal"
+    "$(omarchy-i18n crash.diagnose)"
 }
 
 # With OOMPolicy=continue (used on terminal scopes), a kernel cgroup OOM kill
@@ -206,11 +205,6 @@ journalctl -f -n 0 -o json \
     fi
 
     [[ $pid =~ ^[0-9]+$ ]] || continue
-
-    # The toast only offers a diagnosis, so it has nothing to offer until an
-    # agent is chosen. Checked per crash, not at startup, so picking one takes
-    # effect without restarting this service.
-    [[ -n $(omarchy-default-agent) ]] || continue
 
     now=$EPOCHSECONDS
     crash_at=$now
