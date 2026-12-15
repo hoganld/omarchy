@@ -13,7 +13,7 @@
 # omarchy:subcommand=band [auto|2.4|5|6] [--json] — Show or pin the Wi-Fi frequency band
 # omarchy:examples=omarchy network wifi status | omarchy network wifi list --rescan | omarchy network wifi connect "MyWiFi" --password-stdin | omarchy network wifi band 5
 
-"""Human- and agent-friendly CLI for Wi-Fi management via NetworkManager."""
+"""Human-friendly CLI for Wi-Fi management via NetworkManager."""
 
 import getpass
 import json
@@ -33,7 +33,7 @@ Usage: omarchy network wifi [--json] <command> [args...]
   scan [--json]                         Rescan and list nearby Wi-Fi networks
   connect <ssid> [options]              Connect to a Wi-Fi network
     --password <secret>                   Passphrase (visible in /proc; prefer --password-stdin)
-    --password-stdin                      Read passphrase from stdin (recommended for scripts/agents)
+    --password-stdin                      Read passphrase from stdin (recommended for scripts)
     --identity <user>                     Username for WPA-Enterprise (PEAP/MSCHAPv2)
     --hidden                              Connect to a hidden SSID
     --interface <dev>                     Use a specific Wi-Fi interface

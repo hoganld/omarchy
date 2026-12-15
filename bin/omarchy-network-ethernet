@@ -11,7 +11,7 @@
 # omarchy:subcommand=forget <profile-or-uuid> [--json] — Delete saved Ethernet connection profile(s)
 # omarchy:examples=omarchy network ethernet status | omarchy network ethernet connect | omarchy network ethernet static 192.168.1.50/24 --gateway 192.168.1.1 --dns 1.1.1.1 | omarchy network ethernet dhcp
 
-"""Human- and agent-friendly CLI for wired Ethernet management via NetworkManager."""
+"""Human-friendly CLI for wired Ethernet management via NetworkManager."""
 
 import ipaddress
 import json

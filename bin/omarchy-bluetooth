@@ -14,7 +14,7 @@
 # omarchy:subcommand=trust|untrust <device> [--json] — Mark or unmark a Bluetooth device as trusted
 # omarchy:examples=omarchy bluetooth status | omarchy bluetooth scan | omarchy bluetooth connect "AirPods Pro" | omarchy bluetooth off
 
-"""Human- and agent-friendly CLI for Bluetooth management via BlueZ."""
+"""Human-friendly CLI for Bluetooth management via BlueZ."""
 
 import json
 import os

@@ -62,7 +62,6 @@ gum
 gvfs-mtp
 gvfs-nfs
 gvfs-smb
-herdr
 hype
 hyprland
 hyprland-guiutils
@@ -101,8 +100,6 @@ omacut
 omaview
 omarchy-boot-secure
 omarchy-hyprland-titlebars
-# Local model recipes and their engine.
-omarchy-local-ai
 # Stock power-profiles-daemon has no cppc_cpufreq driver, so profiles do nothing
 # on ARM laptops. Back to stock once upstream merges MR !236 and !239.
 omarchy-power-profiles-daemon
@@ -115,7 +112,6 @@ owe
 pacman-contrib
 pamixer
 papers
-pi-coding-agent
 pinta
 plain
 playwright-cli
