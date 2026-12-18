@@ -25,9 +25,8 @@ announce_network() {
     done
   fi
 
-  # Both setups install packages, so they wait for the link. Each invites only
+  # Fingerprint setup installs packages, so it waits for the link. It invites only
   # once, and only when there is something to set up.
-  bash "$OMARCHY_PATH/install/user/first-run/setup-agent.hook"
   bash "$OMARCHY_PATH/install/user/first-run/setup-fingerprint.hook"
 }
 
