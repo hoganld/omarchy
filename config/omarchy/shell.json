@@ -71,22 +71,10 @@
       ]
     }
   },
-  "dock": {
-    "position": "bottom",
-    "background": "auto",
-    "pinned": [
-      "folio",
-      "omarchy-browser",
-      "omarchy-terminal",
-      "omarchy-agent",
-      "omacalc",
-      "omawrite",
-      "cliamp"
-    ]
-  },
   "plugins": [],
   "disabledPlugins": [
     "omarchy.agents",
+    "omarchy.dock",
     "omarchy.local-models"
   ]
 }
